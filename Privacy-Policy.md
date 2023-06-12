@@ -1,4 +1,4 @@
-<h1>Privacy Policy for DiGi Official</h1>
+<h2>Privacy Policy for DiGi Official</h2>
 </div>
 <div>
 <p>At DiGi Official, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by DiGi Official and how we use it.</p>
