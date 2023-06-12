@@ -1,5 +1,3 @@
-<title>The Code of Conduct</title>
-
 <h1><strong>Code of Conduct</strong></h1>
 <div>
 <p>All participants of DiGi Official are expected to abide by our Code of Conduct, both online and during in-person events that are hosted and/or associated with DiGi Official.</p>
